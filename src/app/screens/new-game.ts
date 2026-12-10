@@ -129,8 +129,7 @@ const CONTINENTS: number[][] = [
                       alt=""
                     />
                     <span>
-                      <b>{{ displayName(i) }}</b
-                      ><br />
+                      <b>{{ displayName(i) }}</b><br />
                       <small>{{ i === 0 ? 'Human' : 'Computer' }}</small>
                     </span>
                   </button>

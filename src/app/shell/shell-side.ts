@@ -41,8 +41,7 @@ const NAV_SLOTS: Record<string, number> = { 'prev-shop': 6, 'next-shop': 7, back
             <p>{{ l.label }}</p>
           } @else {
             <p class="pair">
-              <span>{{ l.label }}</span
-              ><span>{{ l.value }}</span>
+              <span>{{ l.label }}</span><span>{{ l.value }}</span>
             </p>
           }
         }

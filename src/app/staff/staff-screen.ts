@@ -152,8 +152,7 @@ type Filter = StaffRole | 'all';
                   <div class="info">
                     <b>{{ s.name }}</b> <span class="role">{{ roleLabel(s.role) }}</span>
                     <div class="bars">
-                      <span>{{ statName(s.role) }}</span
-                      ><meter
+                      <span>{{ statName(s.role) }}</span><meter
                         min="0"
                         max="100"
                         [value]="mainStat(s)"

@@ -168,8 +168,7 @@ type Mode = 'place' | 'knife' | 'rotate' | 'remove';
         <ul class="groups">
           @for (g of groups(); track g.id) {
             <li>
-              <span>{{ g.label }}</span
-              ><meter
+              <span>{{ g.label }}</span><meter
                 min="0"
                 max="100"
                 low="40"

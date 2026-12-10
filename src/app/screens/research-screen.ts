@@ -50,8 +50,7 @@ const groupLabel = (g: CustomerGroup) => CUSTOMER_GROUPS.find((x) => x.id === g)
       }
     </div>
     <p class="intro">
-      Research for <b>{{ cityName() }}</b
-      >. Travel to another city to research it.
+      Research for <b>{{ cityName() }}</b>. Travel to another city to research it.
     </p>
 
     @switch (page()) {
@@ -110,8 +109,8 @@ const groupLabel = (g: CustomerGroup) => CUSTOMER_GROUPS.find((x) => x.id === g)
                 <ul class="bars">
                   @for (g of mix(); track g.id) {
                     <li>
-                      <span>{{ g.label }}</span
-                      ><span class="bar"><span [style.width.%]="g.bar * 100"></span></span
+                      <span>{{ g.label }}</span><span class="bar"
+                        ><span [style.width.%]="g.bar * 100"></span></span
                       ><span>{{ pct(g.share) }}</span>
                     </li>
                   }
@@ -209,8 +208,8 @@ const groupLabel = (g: CustomerGroup) => CUSTOMER_GROUPS.find((x) => x.id === g)
             <ul class="bars">
               @for (o of owners(); track o.id) {
                 <li [class.me]="o.me">
-                  <span>{{ o.name }}</span
-                  ><span class="bar"><span [style.width.%]="o.turnoverShare * 100"></span></span
+                  <span>{{ o.name }}</span><span class="bar"
+                    ><span [style.width.%]="o.turnoverShare * 100"></span></span
                   ><span>{{ money(o.turnover) }}</span>
                 </li>
               }
@@ -221,8 +220,8 @@ const groupLabel = (g: CustomerGroup) => CUSTOMER_GROUPS.find((x) => x.id === g)
             <ul class="bars">
               @for (o of owners(); track o.id) {
                 <li [class.me]="o.me">
-                  <span>{{ o.name }}</span
-                  ><span class="bar"><span [style.width.%]="o.share * 100"></span></span
+                  <span>{{ o.name }}</span><span class="bar"
+                    ><span [style.width.%]="o.share * 100"></span></span
                   ><span>{{ pct(o.share) }}</span>
                 </li>
               }

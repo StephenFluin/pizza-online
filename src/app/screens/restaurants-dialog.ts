@@ -21,8 +21,7 @@ import { shopCycleTools } from './shop-nav';
         <ol class="list" aria-label="All your pizzerias">
           @for (x of mine(); track x.id) {
             <li [attr.aria-current]="x.id === r.id ? 'true' : null">
-              <b>{{ x.name }}</b
-              ><br />
+              <b>{{ x.name }}</b><br />
               {{ city(x.cityId) }} · {{ x.lastDay.customers }} guests ·
               {{ money(x.lastDay.revenue) }}
             </li>

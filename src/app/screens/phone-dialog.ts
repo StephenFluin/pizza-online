@@ -67,8 +67,7 @@ const GROUPS: { kind: ContactKind; label: string }[] = [
               <div>
                 <p class="ring-title">☎ The phone is ringing…</p>
                 <p>
-                  <b>{{ who.name }}</b
-                  >, {{ who.company }}
+                  <b>{{ who.name }}</b>, {{ who.company }}
                 </p>
                 <button type="button" (click)="phone.answer(ring)">Answer</button>
               </div>
@@ -85,8 +84,7 @@ const GROUPS: { kind: ContactKind; label: string }[] = [
               [alt]="call.contact.name"
             />
             <div>
-              <b>{{ call.contact.name }}</b
-              ><br />
+              <b>{{ call.contact.name }}</b><br />
               {{ call.contact.company }}<br />
               <small>{{ call.ended ? 'Call ended' : 'Connected' }}</small>
             </div>

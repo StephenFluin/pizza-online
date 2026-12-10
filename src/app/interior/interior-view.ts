@@ -138,8 +138,12 @@ type Mode =
             <ul class="appeal">
               @for (g of appeal(); track g.id) {
                 <li>
-                  <span>{{ g.label }}</span
-                  ><meter min="0" max="9" [value]="g.value" [attr.aria-label]="g.label"></meter>
+                  <span>{{ g.label }}</span><meter
+                    min="0"
+                    max="9"
+                    [value]="g.value"
+                    [attr.aria-label]="g.label"
+                  ></meter>
                 </li>
               }
             </ul>

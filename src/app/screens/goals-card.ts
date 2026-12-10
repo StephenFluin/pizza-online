@@ -50,8 +50,7 @@ interface Goal {
               <li [class.done]="g.done" [class.next]="g.id === next()?.id">
                 <span class="tick" aria-hidden="true">{{ g.done ? '✓' : '' }}</span>
                 <div>
-                  <b>{{ g.title }}</b
-                  ><span class="sr-only">{{ g.done ? ' (done)' : '' }}</span>
+                  <b>{{ g.title }}</b><span class="sr-only">{{ g.done ? ' (done)' : '' }}</span>
                   @if (g.id === next()?.id) {
                     <p>{{ g.hint }}</p>
                     <button type="button" class="small" (click)="g.action.run()">

@@ -41,8 +41,7 @@ import { UiService } from '../game/ui.service';
                   alt=""
                 />
                 <p>
-                  A rival pizzeria run by <b>{{ c.name }}</b
-                  >.
+                  A rival pizzeria run by <b>{{ c.name }}</b>.
                 </p>
               </div>
             }
@@ -73,8 +72,7 @@ import { UiService } from '../game/ui.service';
                 alt=""
               />
               <div>
-                Handled by <b>{{ agent.name }}</b
-                ><br /><small>{{ agent.company }}</small>
+                Handled by <b>{{ agent.name }}</b><br /><small>{{ agent.company }}</small>
               </div>
             </div>
             <div class="actions">

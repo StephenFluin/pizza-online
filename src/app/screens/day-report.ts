@@ -110,8 +110,7 @@ import { shopCycleTools } from './shop-nav';
                 <li [class]="f.tone">
                   <span class="icon" aria-hidden="true">{{
                     f.tone === 'good' ? '▲' : f.tone === 'bad' ? '▼' : '•'
-                  }}</span
-                  ><span class="sr-only">{{ toneLabel(f.tone) }}: </span>{{ f.text }}
+                  }}</span><span class="sr-only">{{ toneLabel(f.tone) }}: </span>{{ f.text }}
                 </li>
               }
             </ul>

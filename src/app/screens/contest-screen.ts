@@ -27,8 +27,7 @@ import { ICONS, LcdLine, ShellService, Tool } from '../shell/shell.service';
                   [size]="64"
                   alt=""
                 />
-                <b>{{ j.name }}</b
-                ><small>{{ j.title }}</small>
+                <b>{{ j.name }}</b><small>{{ j.title }}</small>
               </li>
             }
           </ul>
